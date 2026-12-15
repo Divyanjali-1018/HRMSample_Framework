@@ -1,0 +1,18 @@
+{
+  "application": {
+    "url": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+    "adminUsername": "Admin",
+    "adminPassword": "admin123"
+  },
+  "browser": {
+    "name": "chrome",
+    "implicitWait": 20,
+    "explicitWait": 20
+  },
+  "paths": {
+    "downloadDir": "downloads",
+    "screenshotDir": "Screenshot",
+    "profilePicture": "testdata/Picture1.png",
+    "excel": "testdata/TestData.xlsx"
+  }
+}
