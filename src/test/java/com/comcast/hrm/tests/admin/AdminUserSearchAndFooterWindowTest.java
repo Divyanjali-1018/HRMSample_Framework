@@ -57,6 +57,7 @@ public class AdminUserSearchAndFooterWindowTest extends BaseClass {
 				
 				//allow all cookies
 				ReaLpage rp=new ReaLpage(driver);
+				wu.waitForVisibilityOfElement(driver, rp.getAllowAll());
 				rp.getAllowAll().click();
 				
 				//take screenshot
