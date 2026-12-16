@@ -5,6 +5,7 @@ import java.time.Duration;
 
 import org.apache.poi.EncryptedDocumentException;
 import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.Test;
@@ -14,6 +15,7 @@ import com.comcast.hrm.fileUtility.ExcelUtility;
 import com.comcast.hrm.pom.AdminPage;
 import com.comcast.hrm.pom.HomePage;
 import com.comcast.hrm.pom.JobTitlePage;
+import com.comcast.hrm.webDriverUtility.JavaUtility;
 import com.comcast.hrm.webDriverUtility.WebDriverUtility;
 
 public class AddJobTitleAndDeleteTest extends BaseClass{
@@ -27,7 +29,8 @@ public class AddJobTitleAndDeleteTest extends BaseClass{
 		String JobTitle=eu.getDataFromExcel("JobTitle", 1, 0);
 		String JobDescription=eu.getDataFromExcel("JobTitle", 1, 1);
 		
-		
+		JavaUtility ju=new JavaUtility();
+		int rand=ju.getRandomNumber();
 		//navigate to admin->job->job titles
 		hp.getAdminBtn().click();
 		AdminPage ap=new AdminPage(driver);
@@ -37,7 +40,7 @@ public class AddJobTitleAndDeleteTest extends BaseClass{
 		
 		//-> add a job title
 		JobTitlePage jot=new JobTitlePage(driver);
-		jot.getJobTitletextFeild().sendKeys(JobTitle);
+		jot.getJobTitletextFeild().sendKeys(JobTitle+rand);
 		
 		//add a job description
 		jot.getJobDescriptionField().sendKeys(JobDescription);
@@ -47,12 +50,12 @@ public class AddJobTitleAndDeleteTest extends BaseClass{
 		WebDriverUtility wu=new WebDriverUtility();
 		
 		WebDriverWait wait=new WebDriverWait(driver,Duration.ofSeconds(20));
-		String msg=wait.until(ExpectedConditions.presenceOfElementLocated(By.xpath("//p[contains(@class,'toast-message')]"))).getText();
-		wu.waitForVisibilityOfElement(driver, null);
-		System.out.println(msg);
+		WebElement msg=driver.findElement(By.xpath("//p[contains(@class,'toast-message')]"));
+		wu.waitForVisibilityOfElement(driver, msg);
+		System.out.println(msg.getText());
 		
 		//find the job title and delete it 
-		jot.getDeleteIcon(JobTitle).click();
+		jot.getDeleteIcon(JobTitle+rand).click();
 		wait.until(ExpectedConditions.elementToBeClickable(jot.getConfirmDelete()));
 		jot.getConfirmDelete().click();
 		
