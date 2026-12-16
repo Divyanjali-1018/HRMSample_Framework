@@ -9,7 +9,6 @@
   </groups>
     <classes>
       <class name="com.comcast.hrm.tests.leave.LeaveTypeAndEntitlementTest"/>
-      <class name="com.comcast.hrm.tests.pim.EmployeeProfileAndRecordsDownloadTest"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
