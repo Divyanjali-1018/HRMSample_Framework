@@ -102,9 +102,10 @@ public class LeaveTypeAndEntitlementTest extends BaseClass{
 		ep.getConfirm().click();
 			
 		//display the msg
-		String msg2=driver.findElement(By.xpath("//p[contains(@class,'toast-message')]")).getText();
-		System.out.println("Entitlement saving status: "+msg2);
-		Assert.assertEquals(msg2, "Successfully Saved","Entitlement not saved successfully");
+		WebElement msg2=driver.findElement(By.xpath("//p[contains(@class,'toast-message')]"));
+		wu.waitForVisibilityOfElement(driver, msg2);
+		System.out.println("Entitlement saving status: "+msg2.getText());
+		Assert.assertEquals(msg2.getText(), "Successfully Saved","Entitlement not saved successfully");
 		sa.assertAll();
 	}
 }
