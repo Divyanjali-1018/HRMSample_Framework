@@ -102,6 +102,7 @@ public class WebDriverUtility {
 		{
 		File source=ts.getScreenshotAs(OutputType.FILE);
 		File target=new File("./Screenshot/admin_search"+num+".png");
+		target.getParentFile().mkdirs();
 		FileHandler.copy(source, target);
 		ss=null;
 		}
