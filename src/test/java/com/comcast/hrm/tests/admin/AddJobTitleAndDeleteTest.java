@@ -1,13 +1,13 @@
 package com.comcast.hrm.tests.admin;
 
 import java.io.IOException;
-import java.time.Duration;
+//import java.time.Duration;
 
 import org.apache.poi.EncryptedDocumentException;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebElement;
-import org.openqa.selenium.support.ui.ExpectedConditions;
-import org.openqa.selenium.support.ui.WebDriverWait;
+//import org.openqa.selenium.support.ui.ExpectedConditions;
+//import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.Test;
 
 import com.comcast.generic.BaseClass.BaseClass;
@@ -49,19 +49,22 @@ public class AddJobTitleAndDeleteTest extends BaseClass{
 		//display the msg
 		WebDriverUtility wu=new WebDriverUtility();
 		
-		WebDriverWait wait=new WebDriverWait(driver,Duration.ofSeconds(20));
+//		WebDriverWait wait=new WebDriverWait(driver,Duration.ofSeconds(20));
 		WebElement msg=driver.findElement(By.xpath("//p[contains(@class,'toast-message')]"));
 		wu.waitForVisibilityOfElement(driver, msg);
 		System.out.println(msg.getText());
 		
 		//find the job title and delete it 
 		jot.getDeleteIcon(JobTitle+rand).click();
-		wait.until(ExpectedConditions.elementToBeClickable(jot.getConfirmDelete()));
+		wu.waitForElementToBeClickable(driver, jot.getConfirmDelete());
+//		wait.until(ExpectedConditions.elementToBeClickable(jot.getConfirmDelete()));
 		jot.getConfirmDelete().click();
 		
 		//display the msg
-		String result = wait.until(ExpectedConditions.presenceOfElementLocated(By.xpath("//p[contains(@class,'toast-message')]"))).getText();
-		System.out.println(result);
+		WebElement msg2 = driver.findElement(By.xpath("//p[contains(@class,'toast-message')]"));
+		wu.waitForVisibilityOfElement(driver,msg2);
+//		String result = wait.until(ExpectedConditions.presenceOfElementLocated(By.xpath("//p[contains(@class,'toast-message')]"))).getText();
+		System.out.println(msg2.getText());
 	}
 
 }
