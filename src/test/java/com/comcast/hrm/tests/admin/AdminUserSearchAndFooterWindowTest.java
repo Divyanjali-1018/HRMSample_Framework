@@ -1,9 +1,12 @@
 package com.comcast.hrm.tests.admin;
 import java.io.IOException;
+import java.time.Duration;
 import java.util.Set;
 
 import org.apache.poi.EncryptedDocumentException;
 import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.Test;
 
 import com.comcast.generic.BaseClass.BaseClass;
@@ -49,6 +52,9 @@ public class AdminUserSearchAndFooterWindowTest extends BaseClass {
 		//click on the link
 		wu.clickUsingJSE(driver, ap.getFooterLink());
 		
+		
+		new WebDriverWait(driver, Duration.ofSeconds(20))
+		.until(ExpectedConditions.numberOfWindowsToBe(2));
 		//switch to new window and take screenshot
 		Set<String> windows = driver.getWindowHandles();
 		for(String window:windows) {
