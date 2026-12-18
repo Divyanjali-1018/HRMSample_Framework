@@ -2,19 +2,19 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-16T17:36:58 IST" name="Default suite" finished-at="2026-12-16T17:37:38 IST" duration-ms="40527">
+  <suite started-at="2026-12-18T14:31:06 IST" name="Default suite" finished-at="2026-12-18T14:32:39 IST" duration-ms="92879">
     <groups>
-      <group name="functional">
-        <method signature="AdminUserSearchAndFooterWindowTest.usersFooterLinks()[pri:0, instance:com.comcast.hrm.tests.admin.AdminUserSearchAndFooterWindowTest@49ec71f8]" name="usersFooterLinks" class="com.comcast.hrm.tests.admin.AdminUserSearchAndFooterWindowTest"/>
-      </group> <!-- functional -->
+      <group name="integration">
+        <method signature="LeaveTypeAndEntitlementTest.addLeaveNEntitlement()[pri:0, instance:com.comcast.hrm.tests.leave.LeaveTypeAndEntitlementTest@49ec71f8]" name="addLeaveNEntitlement" class="com.comcast.hrm.tests.leave.LeaveTypeAndEntitlementTest"/>
+      </group> <!-- integration -->
     </groups>
-    <test started-at="2026-12-16T17:36:58 IST" name="Default test" finished-at="2026-12-16T17:37:38 IST" duration-ms="40527">
-      <class name="com.comcast.hrm.tests.admin.AdminUserSearchAndFooterWindowTest">
-        <test-method is-config="true" signature="BS()[pri:0, instance:com.comcast.hrm.tests.admin.AdminUserSearchAndFooterWindowTest@49ec71f8]" started-at="2026-12-16T17:36:57 IST" name="BS" finished-at="2026-12-16T17:36:58 IST" duration-ms="838" status="PASS">
+    <test started-at="2026-12-18T14:31:06 IST" name="Default test" finished-at="2026-12-18T14:32:39 IST" duration-ms="92879">
+      <class name="com.comcast.hrm.tests.leave.LeaveTypeAndEntitlementTest">
+        <test-method is-config="true" signature="BS()[pri:0, instance:com.comcast.hrm.tests.leave.LeaveTypeAndEntitlementTest@49ec71f8]" started-at="2026-12-18T14:31:05 IST" name="BS" finished-at="2026-12-18T14:31:06 IST" duration-ms="1058" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- BS -->
-        <test-method is-config="true" signature="launchBrowser(java.lang.String)[pri:0, instance:com.comcast.hrm.tests.admin.AdminUserSearchAndFooterWindowTest@49ec71f8]" started-at="2026-12-16T17:36:58 IST" name="launchBrowser" finished-at="2026-12-16T17:37:15 IST" duration-ms="16879" status="PASS">
+        <test-method is-config="true" signature="launchBrowser(java.lang.String)[pri:0, instance:com.comcast.hrm.tests.leave.LeaveTypeAndEntitlementTest@49ec71f8]" started-at="2026-12-18T14:31:07 IST" name="launchBrowser" finished-at="2026-12-18T14:31:43 IST" duration-ms="36275" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -25,27 +25,27 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- launchBrowser -->
-        <test-method is-config="true" signature="Login()[pri:0, instance:com.comcast.hrm.tests.admin.AdminUserSearchAndFooterWindowTest@49ec71f8]" started-at="2026-12-16T17:37:15 IST" name="Login" finished-at="2026-12-16T17:37:16 IST" duration-ms="1215" status="PASS">
+        <test-method is-config="true" signature="Login()[pri:0, instance:com.comcast.hrm.tests.leave.LeaveTypeAndEntitlementTest@49ec71f8]" started-at="2026-12-18T14:31:43 IST" name="Login" finished-at="2026-12-18T14:31:44 IST" duration-ms="1218" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Login -->
-        <test-method signature="usersFooterLinks()[pri:0, instance:com.comcast.hrm.tests.admin.AdminUserSearchAndFooterWindowTest@49ec71f8]" started-at="2026-12-16T17:37:16 IST" name="usersFooterLinks" finished-at="2026-12-16T17:37:36 IST" duration-ms="19900" status="PASS">
+        <test-method signature="addLeaveNEntitlement()[pri:0, instance:com.comcast.hrm.tests.leave.LeaveTypeAndEntitlementTest@49ec71f8]" started-at="2026-12-18T14:31:44 IST" name="addLeaveNEntitlement" finished-at="2026-12-18T14:32:37 IST" duration-ms="52877" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- usersFooterLinks -->
-        <test-method is-config="true" signature="Logout()[pri:0, instance:com.comcast.hrm.tests.admin.AdminUserSearchAndFooterWindowTest@49ec71f8]" started-at="2026-12-16T17:37:36 IST" name="Logout" finished-at="2026-12-16T17:37:38 IST" duration-ms="1564" status="PASS">
+        </test-method> <!-- addLeaveNEntitlement -->
+        <test-method is-config="true" signature="Logout()[pri:0, instance:com.comcast.hrm.tests.leave.LeaveTypeAndEntitlementTest@49ec71f8]" started-at="2026-12-18T14:32:37 IST" name="Logout" finished-at="2026-12-18T14:32:39 IST" duration-ms="1499" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Logout -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.comcast.hrm.tests.admin.AdminUserSearchAndFooterWindowTest@49ec71f8]" started-at="2026-12-16T17:37:38 IST" name="closeBrowser" finished-at="2026-12-16T17:37:38 IST" duration-ms="576" status="PASS">
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.comcast.hrm.tests.leave.LeaveTypeAndEntitlementTest@49ec71f8]" started-at="2026-12-18T14:32:39 IST" name="closeBrowser" finished-at="2026-12-18T14:32:39 IST" duration-ms="493" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method is-config="true" signature="AS()[pri:0, instance:com.comcast.hrm.tests.admin.AdminUserSearchAndFooterWindowTest@49ec71f8]" started-at="2026-12-16T17:37:39 IST" name="AS" finished-at="2026-12-16T17:37:39 IST" duration-ms="4" status="PASS">
+        <test-method is-config="true" signature="AS()[pri:0, instance:com.comcast.hrm.tests.leave.LeaveTypeAndEntitlementTest@49ec71f8]" started-at="2026-12-18T14:32:40 IST" name="AS" finished-at="2026-12-18T14:32:40 IST" duration-ms="5" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- AS -->
-      </class> <!-- com.comcast.hrm.tests.admin.AdminUserSearchAndFooterWindowTest -->
+      </class> <!-- com.comcast.hrm.tests.leave.LeaveTypeAndEntitlementTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

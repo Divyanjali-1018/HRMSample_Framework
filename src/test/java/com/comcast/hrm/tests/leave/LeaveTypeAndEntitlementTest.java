@@ -12,6 +12,7 @@ import org.testng.annotations.Test;
 import org.testng.asserts.SoftAssert;
 
 import com.comcast.generic.BaseClass.BaseClass;
+import com.comcast.hrm.RetryListener.RetryAnalyserImp;
 import com.comcast.hrm.fileUtility.ExcelUtility;
 import com.comcast.hrm.pom.EntilementsPage;
 import com.comcast.hrm.pom.HomePage;
@@ -24,7 +25,7 @@ import com.comcast.hrm.webDriverUtility.WebDriverUtility;
 
 public class LeaveTypeAndEntitlementTest extends BaseClass{
 	
-	@Test(groups="integration")
+	@Test(groups="integration", retryAnalyzer=RetryAnalyserImp.class)
 	public void addLeaveNEntitlement() throws EncryptedDocumentException, IOException, InterruptedException {
 		//Go to PIM -> add employee
 		HomePage hp=new HomePage(driver);
