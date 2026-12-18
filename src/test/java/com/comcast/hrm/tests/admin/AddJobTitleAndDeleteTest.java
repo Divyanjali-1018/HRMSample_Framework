@@ -56,7 +56,6 @@ public class AddJobTitleAndDeleteTest extends BaseClass{
 		//find the job title and delete it 
 		jot.getDeleteIcon(JobTitle+rand).click();
 		wu.waitForElementToBeClickable(driver, jot.getConfirmDelete());
-//		wait.until(ExpectedConditions.elementToBeClickable(jot.getConfirmDelete()));
 		jot.getConfirmDelete().click();
 		
 		//display the msg
