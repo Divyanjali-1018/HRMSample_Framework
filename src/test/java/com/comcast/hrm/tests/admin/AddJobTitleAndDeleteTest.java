@@ -49,7 +49,6 @@ public class AddJobTitleAndDeleteTest extends BaseClass{
 		//display the msg
 		WebDriverUtility wu=new WebDriverUtility();
 		
-//		WebDriverWait wait=new WebDriverWait(driver,Duration.ofSeconds(20));
 		WebElement msg=driver.findElement(By.xpath("//p[contains(@class,'toast-message')]"));
 		wu.waitForVisibilityOfElement(driver, msg);
 		System.out.println(msg.getText());
