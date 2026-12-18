@@ -6,6 +6,9 @@ pipeline {
         string(name: 'UN', defaultValue: 'Admin', description: 'Enter username')
         password(name: 'PSWD', defaultValue: 'admin123', description: 'Enter password')
     }
+    triggers {
+        pollSCM('* * * * *')
+    }
 
     stages {
         stage('OrangeHRM_FT') {
