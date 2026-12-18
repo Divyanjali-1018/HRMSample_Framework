@@ -14,7 +14,7 @@ pipeline {
         stage('OrangeHRM_FT') {
             steps {
                 script {
-                    build job: 'OrangeHRM_IT',
+                    build job: 'OrangeHRM_FT',
                     parameters: [
                         choice(name: 'Suite_file', value: params.Suite_file),
                         choice(name: 'UN', value: params.UN),
@@ -27,6 +27,7 @@ pipeline {
         stage('OrangeHRM_IT') {
             steps {
                 script {
+                	 build job: 'OrangeHRM_IT',
                     parameters: [
                         choice(name: 'Suite_file', value: params.Suite_file),
                         choice(name: 'UN', value: params.UN),
