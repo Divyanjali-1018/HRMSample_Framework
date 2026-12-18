@@ -3,8 +3,8 @@ pipeline {
 
     parameters {
         choice(name: 'Suite_file', choices: ['FT', 'II'], description: 'Select suite file')
-        string(name: 'UN', defaultValue: 'Admin', description: 'Enter username')
-        password(name: 'PSWD', defaultValue: 'admin123', description: 'Enter password')
+        choice(name: 'UN', choices: ['Admin'], description: 'Enter username')
+        choice(name: 'PSWD', choices: ['admin123'], description: 'Enter password')
     }
     triggers {
         pollSCM('* * * * *')
@@ -16,9 +16,9 @@ pipeline {
                 script {
                     build job: 'OrangeHRM_IT',
                     parameters: [
-                        string(name: 'Suite_file', value: params.Suite_file),
-                        string(name: 'UN', value: params.UN),
-                        password(name: 'PSWD', value: params.PSWD)
+                        choice(name: 'Suite_file', value: params.Suite_file),
+                        choice(name: 'UN', value: params.UN),
+                        choice(name: 'PSWD', value: params.PSWD)
                     ]
                 }
             }
@@ -29,9 +29,9 @@ pipeline {
                 script {
                     build job: 'OrangeHRM_IT',
                     parameters: [
-                        string(name: 'Suite_file', value: params.Suite_file),
-                        string(name: 'UN', value: params.UN),
-                        password(name: 'PSWD', value: params.PSWD)
+                        choice(name: 'Suite_file', value: params.Suite_file),
+                        choice(name: 'UN', value: params.UN),
+                        choice(name: 'PSWD', value: params.PSWD)
                     ]
                 }
             }
